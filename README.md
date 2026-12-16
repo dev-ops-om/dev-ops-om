@@ -32,7 +32,7 @@
 | :--- | :--- | :--- |
 | **BookMyTicket** | Concurrency-safe ticket booking system using **PostgreSQL `SELECT ... FOR UPDATE`** row-level locking + **MongoDB Atlas** JWT auth and 1-click demo mode. | [Live App](https://book-my-ticket-movie-ticket-booking.onrender.com/) &middot; [GitHub](https://github.com/dev-ops-om/Book-My-Ticket--Movie-ticket-booking-system) |
 | **1M Checkboxes** | Real-time collaborative 1,000,000-checkbox grid stored in **125 KB Redis Bitmap**, synced via **Socket.IO + Redis Pub/Sub**, custom Redis rate limiter, and OIDC auth. | [Live App](https://onem-checkboxes-x6lx.onrender.com) &middot; [GitHub](https://github.com/dev-ops-om/1M-Checkboxes) |
-| **OAuth-OIDC-Core** | Custom **OAuth 2.0 & OpenID Connect** provider from scratch: PKCE (`S256`), `RS256` ID tokens + JWKS, pairwise `sub`, refresh token rotation & reuse detection. | [GitHub](https://github.com/dev-ops-om/OAuth-OIDC-Core) |
+| **OAuth-OIDC-Core** | Custom **OAuth 2.0 & OpenID Connect** provider from scratch: PKCE (`S256`), `RS256` ID tokens + JWKS, pairwise `sub`, refresh token rotation & reuse detection. | [Live App](https://oauth-oidc-core.onrender.com/) &middot; [GitHub](https://github.com/dev-ops-om/OAuth-OIDC-Core) |
 
 ---
 
